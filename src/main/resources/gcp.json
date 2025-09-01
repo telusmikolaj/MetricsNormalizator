@@ -1,0 +1,4 @@
+[
+  {"vm":"g-3","timestamp":1693300800,"metrics":{"cpu":42,"mem":73}},
+  {"vm":"g-3","timestamp":1693300860,"metrics":{"cpu":45,"mem":70}}
+]
